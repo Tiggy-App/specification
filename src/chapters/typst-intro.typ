@@ -7,7 +7,7 @@
 + číslovaný bod
 
 #figure(
-  image("../figures/husa.png", width: 80%),
+  image("/assets/figures/husa.png", width: 80%),
   caption: [High-level architecture],
 ) <fig-arch>
 

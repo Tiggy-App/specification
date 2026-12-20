@@ -1,5 +1,6 @@
 {
+  "tinymist.rootPath": "${workspaceFolder}",
   "tinymist.outputPath": "$root/out/$name",
-  "tinymist.exportPdf": "onSave",
-  "tinymist.fontPaths": ["${workspaceFolder}/fonts"]
+  "tinymist.exportPdf": "onDocumentHasTitle",
+  "tinymist.fontPaths": ["${workspaceFolder}/assets/fonts"],
 }
